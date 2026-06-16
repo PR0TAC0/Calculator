@@ -1,0 +1,16 @@
+C:\Users\PC\source\repos\Derivate\Derivate\bin\Debug\net10.0-windows\Derivate.exe
+C:\Users\PC\source\repos\Derivate\Derivate\bin\Debug\net10.0-windows\Derivate.deps.json
+C:\Users\PC\source\repos\Derivate\Derivate\bin\Debug\net10.0-windows\Derivate.runtimeconfig.json
+C:\Users\PC\source\repos\Derivate\Derivate\bin\Debug\net10.0-windows\Derivate.dll
+C:\Users\PC\source\repos\Derivate\Derivate\bin\Debug\net10.0-windows\Derivate.pdb
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.Form1.resources
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.csproj.GenerateResource.cache
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.AssemblyInfoInputs.cache
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.AssemblyInfo.cs
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.csproj.CoreCompileInputs.cache
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.dll
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\refint\Derivate.dll
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.pdb
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\Derivate.genruntimeconfig.cache
+C:\Users\PC\source\repos\Derivate\Derivate\obj\Debug\net10.0-windows\ref\Derivate.dll
